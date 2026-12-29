@@ -1,0 +1,4 @@
+tests/ # local tests
+.venv/
+nanogpt/ # forked repository
+DEPR_* local deprecated versioning
